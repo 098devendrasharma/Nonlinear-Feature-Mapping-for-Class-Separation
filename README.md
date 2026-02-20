@@ -45,7 +45,7 @@ This technique is conceptually related to the **Kernel Trick** used in Support V
 Nonlinear Feature Mapping for Class Separation/
 │
 ├── data/
-│ └── train.csv # Generated dataset
+│ └── train.csv 
 │
 ├── models/
 │ └── svm_rbf.pkl # Trained SVM model
